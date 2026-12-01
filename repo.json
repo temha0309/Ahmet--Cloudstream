@@ -1,0 +1,9 @@
+
+{
+  "name": "Ahmet CloudStream",
+  "description": "Turkish and International Extensions",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/recloudstream/extensions/builds/plugins.json"
+  ]
+}
