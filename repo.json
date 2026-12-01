@@ -1,7 +1,8 @@
 
+
 {
   "name": "Ahmet CloudStream",
-  "description": "Turkish and International Extensions",
+  "description": "Turkce ve Uluslararasi Medya Merkezi",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/recloudstream/extensions/builds/plugins.json"
